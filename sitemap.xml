@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://royalfitnessclub.co.in/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.00</priority>
+    <image:image>
+      <image:loc>https://royalfitnessclub.co.in/assets/images/social-preview.jpg</image:loc>
+      <image:title>Best Gym in Chandrapur - Royal Fitness Club</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://royalfitnessclub.co.in/assets/images/hero-welcome.webp</image:loc>
+      <image:title>Royal Fitness Club Chandrapur</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://royalfitnessclub.co.in/assets/images/new-hero-cardio-wide.webp</image:loc>
+      <image:title>Royal Fitness Club cardio and gym floor</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://royalfitnessclub.co.in/personal-training/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.82</priority>
+  </url>
+  <url>
+    <loc>https://royalfitnessclub.co.in/membership-plans/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.82</priority>
+  </url>
+  <url>
+    <loc>https://royalfitnessclub.co.in/zumba-yoga/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.78</priority>
+  </url>
+  <url>
+    <loc>https://royalfitnessclub.co.in/franchise/</loc>
+    <lastmod>2026-06-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
+</urlset>
